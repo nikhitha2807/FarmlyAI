@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints
+dataset/
+logs/
+models/
+.env
+.vscode/
+.idea/
+*.log
